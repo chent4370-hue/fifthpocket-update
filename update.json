@@ -1,8 +1,8 @@
 {
-  "version": "1.5.5",
-  "versionCode": 25,
-  "notes": "1. 新增更新推送：启动时自动检查新版本，设置页可手动「检查更新」\n2. 发现新版本弹窗：显示更新说明，可复制链接、打开下载链接、忽略此版本或稍后再说\n3. 首页顶部新增「发现新版本」提示条，点「查看」可再次打开弹窗\n4. 新增安卓下载页：版本、更新说明、下载按钮都读同一份线上清单，以后换下载链接不用重新出包",
-  "downloadUrl": "https://my.feishu.cn/file/AGnKbwhH2oqizmxu5tucIgRZnid",
-  "apkUrl": "",
+  "version": "1.5.7-test",
+  "versionCode": 27,
+  "notes": "1. 测试：每次启动强制检查更新\n2. 有新版本就弹窗说明更新内容\n3. 点「稍后」后杀掉重开仍应再弹",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WvSfb8NjmowUvOxXUJLc4lIxnCf",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WvSfb8NjmowUvOxXUJLc4lIxnCf",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
