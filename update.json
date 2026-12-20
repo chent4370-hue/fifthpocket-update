@@ -1,8 +1,8 @@
 {
-  "version": "1.5.8",
-  "versionCode": 28,
-  "notes": "1. 背包数量改按角标字形识别：内置 0~6、8、9 共 88 个真机字形模板，解决「×3 读成 ×8」「×9 读成 ×6」；没把握时自动回退到原来的 OCR 多路复核（预览/紧框/宽框）\n2. 修抓帧滞后读到上一格旧面板：新面板的名字和描述与上一格完全相同时，等 300ms 抓新帧复读；仍相同再点一次确认，避免把「通用奇珍装扮(解锁)」读成上一格「永久身份(残影)」\n3. 角标样本补全 6 和 9（来自荣耀真机两轮实测），缺 7 的字形仍自动走 OCR 兜底，不会卡住\n4. 荣耀真机全链路复测通过：进游戏 30.5 秒 + 背包扫描 21.9 秒 + 协会 10.4 秒，全程 65.7 秒；3 屏 30 格 25 种道具全部入库，30 格数量和游戏截图逐格核对一致（25 格字形模板直读、4 格 OCR、1 格兜底）\n5. 日志保持够用：每格记录数量来源（字形相似度/领先分或 OCR 三路原值）、旧帧复核、抓帧体检、逐步与逐格耗时，单趟约 21KB",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UpkGbLIK3oBmckxpBYdch4Amnpe",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UpkGbLIK3oBmckxpBYdch4Amnpe",
+  "version": "1.5.9",
+  "versionCode": 29,
+  "notes": "1. 修「归宿点书→手记」过渡帧被误判成公告页、立刻点左上返回又弹回归宿的循环：公告页返回改为连续 3 帧（约 0.8 秒）复核确认才点，手记/背包自己的返回箭头不再被误点，也不会把刚打开的背包提前关掉\n2. 背包「第 6 列幻影列」导致的重复点击/反复读同一格已在 1.5.6 修复；本版继续保留实测框约束（最多 5 列、只在实测中心两侧外推半格）和同名同描述复核，不会再多出一列乱点\n3. 荣耀真机 v1.5.9 复测通过：进游戏 20.8 秒（含公告页 3 帧复核）+ 背包扫描 19.8 秒 + 协会 10.1 秒，全程 53.4 秒；2 屏 30 格 25 种道具全部入库，逐格无重复点击、无旧帧告警\n4. 日志新增「看到疑似公告页→先不复点返回」与「连续 3 帧确认」记录，用户诊断包里能直接看到有没有发生/避免误返回\n5. 小米 2400×1080 与小米 Pad 6 Pro 的画幅适配沿用 v1.5.6 的通用画幅/网格修复；这两台本次没有真机，仍需用户实测确认",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsC0bnBn6op9wgxRodBcnIsLnmf",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsC0bnBn6op9wgxRodBcnIsLnmf",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
