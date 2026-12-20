@@ -1,8 +1,8 @@
 {
-  "version": "1.5.11",
-  "versionCode": 31,
-  "notes": "1. 自动识别平板/非手机画幅：按内容区宽高比判定（<1.95 或 >2.45），平板画幅跳过手机 HUD 标定，统一按 Fit 拉伸映射点击；手机画幅原路径不变\n2. 平板下进游戏改用 OCR + 箭头结构识别活动页/大厅/手记/背包，不再点固定手机坐标；平板跳过顶栏与协会，避免写错数据\n3. 背包网格改为全屏梯度连通域动态找列/排（不写死列数），详情栏整屏 OCR 解析道具名、描述、数量，并过滤预览角标短词\n4. 回顶和翻页按实测网格的列缝/行距动态定位，翻到到底后补读最后一排，避免漏读或只扫底部几排覆盖库存\n5. 实测：荣耀 BKQ-AN00 用 16:10 画幅（1256×2010 模拟屏，游戏画面 2010×1256）跑通 5 列×6 排：回顶 2 次 + 翻页到底补读，累计 30 格 26 种，总 24.7 秒；手机原画幅 2760×1256 回归 30 格 25 种 + 顶栏 + 协会正常，总 36.2 秒\n6. 说明：16:10 平板路线来自荣耀模拟屏实测，真实小米 Pad 等平板真机尚未实测；红米特供版本次未改",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PAa4b8g63oiwGlxT29Ecj1ygn7d",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PAa4b8g63oiwGlxT29Ecj1ygn7d",
+  "version": "1.5.12",
+  "versionCode": 32,
+  "notes": "1. 平板背包统一按最多 5 列处理：网格检测列数上限设为 5，不再识别第 6 列；早先“平板 6 列×8 排”的说法没有真机实测依据，已废止\n2. 目前唯一实测的平板画幅来自荣耀 BKQ-AN00 16:10 模拟屏（1256×2010，游戏画面 2010×1256）：实测为 5 列×6 排、每屏 3 整排；真实小米平板等真机背包仍未实测，不再做 6 列假设\n3. v1.5.12 复测：荣耀 16:10 模拟屏按 5 列动态找网格，回顶 1 轮 + 翻页 2 屏 + 到底补读，累计 30 格 25 种，背包用时 20 秒（含进游戏总 44.1 秒）；恢复手机原画幅 2760×1256 回归：顶栏 + 30 格 25 种 + 协会全部正常，总 38.1 秒\n4. 红米特供版本次未改",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3X5bPxS1odS0ixETZycKfx5n8c",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3X5bPxS1odS0ixETZycKfx5n8c",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
