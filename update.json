@@ -1,8 +1,8 @@
 {
-  "version": "1.5.10",
-  "versionCode": 30,
-  "notes": "1. 修渠道服背包到底收尾漏读最后两排：v1.5.9 在最后一屏遇到「拖 372px ≈ 1.56 排」的半截位移时按残差拒收，再拖 1 排不动走「到底复核」；因为最底半排没被网格框出来（cutPending=false），到底后跳过了补读直接收尾，最后两整排（10 格）从没点开\n2. v1.5.10 改为：只要确认到底，无论之前是整排、半截位移还是 cutPending，一律抓最终屏做「到底补读」，按首排名字/几何位移对齐后把没读过的排全部补齐\n3. 荣耀 BKQ-AN00 渠道服真机复测：3 屏到底补读新读 7 格（最后两排 5+2，末排 3 格为空），累计 42 格 33 种全部入库；全程 51.3 秒（进游戏 4.8 秒 + 背包 32.1 秒 + 协会 11.4 秒），无重复计数\n4. 日志新增「到底补读：最终屏 N 排（可读 N 排）」「两端名字对上 → 旧第 N 排」「从第 N 排开始补读」「到底补读完成：新读 N 格」记录，能直接核对收尾有没有读全\n5. 说明：本版修的是手机背包到底漏读；平板 6 列×8 排背包目前没有真机数据，仍未适配",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JihNbHpozoaqI3xY8epcqFq4naf",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JihNbHpozoaqI3xY8epcqFq4naf",
+  "version": "1.5.11",
+  "versionCode": 31,
+  "notes": "1. 自动识别平板/非手机画幅：按内容区宽高比判定（<1.95 或 >2.45），平板画幅跳过手机 HUD 标定，统一按 Fit 拉伸映射点击；手机画幅原路径不变\n2. 平板下进游戏改用 OCR + 箭头结构识别活动页/大厅/手记/背包，不再点固定手机坐标；平板跳过顶栏与协会，避免写错数据\n3. 背包网格改为全屏梯度连通域动态找列/排（不写死列数），详情栏整屏 OCR 解析道具名、描述、数量，并过滤预览角标短词\n4. 回顶和翻页按实测网格的列缝/行距动态定位，翻到到底后补读最后一排，避免漏读或只扫底部几排覆盖库存\n5. 实测：荣耀 BKQ-AN00 用 16:10 画幅（1256×2010 模拟屏，游戏画面 2010×1256）跑通 5 列×6 排：回顶 2 次 + 翻页到底补读，累计 30 格 26 种，总 24.7 秒；手机原画幅 2760×1256 回归 30 格 25 种 + 顶栏 + 协会正常，总 36.2 秒\n6. 说明：16:10 平板路线来自荣耀模拟屏实测，真实小米 Pad 等平板真机尚未实测；红米特供版本次未改",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PAa4b8g63oiwGlxT29Ecj1ygn7d",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PAa4b8g63oiwGlxT29Ecj1ygn7d",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
