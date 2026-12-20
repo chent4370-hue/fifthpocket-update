@@ -1,8 +1,8 @@
 {
-  "version": "1.5.9",
-  "versionCode": 29,
-  "notes": "1. 修「归宿点书→手记」过渡帧被误判成公告页、立刻点左上返回又弹回归宿的循环：公告页返回改为连续 3 帧（约 0.8 秒）复核确认才点，手记/背包自己的返回箭头不再被误点，也不会把刚打开的背包提前关掉\n2. 背包「第 6 列幻影列」导致的重复点击/反复读同一格已在 1.5.6 修复；本版继续保留实测框约束（最多 5 列、只在实测中心两侧外推半格）和同名同描述复核，不会再多出一列乱点\n3. 荣耀真机 v1.5.9 复测通过：进游戏 20.8 秒（含公告页 3 帧复核）+ 背包扫描 19.8 秒 + 协会 10.1 秒，全程 53.4 秒；2 屏 30 格 25 种道具全部入库，逐格无重复点击、无旧帧告警\n4. 日志新增「看到疑似公告页→先不复点返回」与「连续 3 帧确认」记录，用户诊断包里能直接看到有没有发生/避免误返回\n5. 小米 2400×1080 与小米 Pad 6 Pro 的画幅适配沿用 v1.5.6 的通用画幅/网格修复；这两台本次没有真机，仍需用户实测确认",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsC0bnBn6op9wgxRodBcnIsLnmf",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsC0bnBn6op9wgxRodBcnIsLnmf",
+  "version": "1.5.10",
+  "versionCode": 30,
+  "notes": "1. 修渠道服背包到底收尾漏读最后两排：v1.5.9 在最后一屏遇到「拖 372px ≈ 1.56 排」的半截位移时按残差拒收，再拖 1 排不动走「到底复核」；因为最底半排没被网格框出来（cutPending=false），到底后跳过了补读直接收尾，最后两整排（10 格）从没点开\n2. v1.5.10 改为：只要确认到底，无论之前是整排、半截位移还是 cutPending，一律抓最终屏做「到底补读」，按首排名字/几何位移对齐后把没读过的排全部补齐\n3. 荣耀 BKQ-AN00 渠道服真机复测：3 屏到底补读新读 7 格（最后两排 5+2，末排 3 格为空），累计 42 格 33 种全部入库；全程 51.3 秒（进游戏 4.8 秒 + 背包 32.1 秒 + 协会 11.4 秒），无重复计数\n4. 日志新增「到底补读：最终屏 N 排（可读 N 排）」「两端名字对上 → 旧第 N 排」「从第 N 排开始补读」「到底补读完成：新读 N 格」记录，能直接核对收尾有没有读全\n5. 说明：本版修的是手机背包到底漏读；平板 6 列×8 排背包目前没有真机数据，仍未适配",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JihNbHpozoaqI3xY8epcqFq4naf",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JihNbHpozoaqI3xY8epcqFq4naf",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
