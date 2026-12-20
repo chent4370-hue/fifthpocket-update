@@ -1,0 +1,8 @@
+{
+  "version": "1.5.5",
+  "versionCode": 25,
+  "notes": "1. 新增更新推送：启动时自动检查新版本，设置页可手动「检查更新」\n2. 发现新版本弹窗：显示更新说明，可「复制链接」或「打开下载链接」\n3. 下载链接只写在线上清单 update.json 里，以后换链接不用重新出包\n4. 首页顶部新增「发现新版本」提示条",
+  "downloadUrl": "",
+  "apkUrl": "",
+  "pageUrl": "https://gcore.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/index.html"
+}
