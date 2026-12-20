@@ -1,7 +1,7 @@
 {
-  "version": "1.5.7-test",
-  "versionCode": 27,
-  "notes": "1. 测试：每次启动强制检查更新\n2. 有新版本就弹窗说明更新内容\n3. 点「稍后」后杀掉重开仍应再弹",
+  "version": "1.5.6",
+  "versionCode": 26,
+  "notes": "1. 启动游戏后不再卡死：抓帧断了会自动重建画面（开着录屏也能恢复），被弹回桌面会自动重新拉起第五人格\n2. 平板（3:2 / 16:10 等非常规画幅）也能识别页面：活动页、归宿大厅、手记、背包识别适配，小米 Pad 6 Pro 等平板可用\n3. 背包网格不再多认出一列幻影格：不会重复点击、不会重复计数，到底补读不再把已读的排重读一遍\n4. 诊断日志更充足：每趟最多留 48 张截图（跨趟不覆盖），导出最多带 80 张图、24 份日志；进游戏每一步都存一张图\n5. 每次打开 App 强制检查更新，有新版本就弹窗说明更新内容（去掉自动检查开关，保留手动检查）\n6. 下载链接改为免登录直链：下载页和 App 内「下载并安装」都不再跳飞书登录",
   "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WvSfb8NjmowUvOxXUJLc4lIxnCf",
   "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WvSfb8NjmowUvOxXUJLc4lIxnCf",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
