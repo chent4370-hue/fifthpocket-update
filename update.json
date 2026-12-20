@@ -1,8 +1,8 @@
 {
-  "version": "1.5.12",
-  "versionCode": 32,
-  "notes": "1. 平板背包统一按最多 5 列处理：网格检测列数上限设为 5，不再识别第 6 列；早先“平板 6 列×8 排”的说法没有真机实测依据，已废止\n2. 目前唯一实测的平板画幅来自荣耀 BKQ-AN00 16:10 模拟屏（1256×2010，游戏画面 2010×1256）：实测为 5 列×6 排、每屏 3 整排；真实小米平板等真机背包仍未实测，不再做 6 列假设\n3. v1.5.12 复测：荣耀 16:10 模拟屏按 5 列动态找网格，回顶 1 轮 + 翻页 2 屏 + 到底补读，累计 30 格 25 种，背包用时 20 秒（含进游戏总 44.1 秒）；恢复手机原画幅 2760×1256 回归：顶栏 + 30 格 25 种 + 协会全部正常，总 38.1 秒\n4. 红米特供版本次未改",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3X5bPxS1odS0ixETZycKfx5n8c",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L3X5bPxS1odS0ixETZycKfx5n8c",
+  "version": "1.5.14",
+  "versionCode": 34,
+  "notes": "1. 新增「识别辅助框」：自动识别到哪里，就在屏幕上实时框住哪里；转到下一个识别区，上一个框立即消失，停下来自动收掉\n2. 顶栏 紫薯 / 线索 / 灵感 / 回声 按从左到右依次亮框（在原识别总耗时内播完，不额外拖慢）\n3. 背包逐格框物品、框卡面数量数字、框右侧详情文字；协会图标 / 主页字段 / 商店碎片、进入游戏的各入口按钮也有对应框\n4. 首页「自动识别」卡片和设置页新增「显示识别辅助框」开关，默认开，可随时关闭；框画在识别区外沿，不遮住识别像素\n5. 同时包含 v1.5.13 的角标数字字形与面板识别修正；本版已完成编译校验，真机识别框效果待手机实测",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IpFobRbNSo3E0dxwIYGcSeEdnwf",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IpFobRbNSo3E0dxwIYGcSeEdnwf",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
