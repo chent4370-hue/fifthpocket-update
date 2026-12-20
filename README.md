@@ -5,18 +5,21 @@
 | 文件 | 作用 |
 |---|---|
 | `update.json` | App「检查更新」读的清单：`version` / `versionCode` / `notes` / `downloadUrl` / `apkUrl` / `pageUrl` |
-| `index.html` | 给人看的下载页：打开时现读同目录 `update.json`，实时显示版本号、更新说明、下载按钮 |
+| `index.html` | 给人看的下载页（发布于 doubao-html：app_17ma30thrh7，线上地址 https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7 ）。打开时现读线上 `update.json`，实时显示版本号、更新说明、下载按钮 |
 
-## App 读清单的地址（按顺序并发试，谁先返回用谁）
+## App 读清单的顺序
 
-1. `https://gcore.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
-2. `https://testingcf.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
-3. `https://fastly.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
-4. `https://cdn.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
-5. `https://raw.githubusercontent.com/chent4370-hue/fifthpocket-update/main/update.json`
-6. `https://github.com/chent4370-hue/fifthpocket-update/raw/main/update.json`
+1. **GitHub Contents API（永远最新，无 CDN 缓存，主力）**：
+   `https://api.github.com/repos/chent4370-hue/fifthpocket-update/contents/update.json`（请求头 `Accept: application/vnd.github.raw`）。匿名限流 60 次/小时/IP，够用。
+2. 第 1 步失败（限流/不通）时，下面 6 个 CDN 候选并发拉，谁先返回有效清单用谁：
+   1. `https://gcore.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
+   2. `https://testingcf.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
+   3. `https://fastly.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
+   4. `https://cdn.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json`
+   5. `https://raw.githubusercontent.com/chent4370-hue/fifthpocket-update/main/update.json`
+   6. `https://github.com/chent4370-hue/fifthpocket-update/raw/main/update.json`
 
-下载页地址：`https://gcore.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/index.html`
+> 注意：jsDelivr 对分支文件有约 12 小时缓存（`s-maxage=43200`），purge 后部分镜像仍可能滞后数分钟。所以 App 和下载页都先走 api.github.com，jsDelivr 只作兜底。
 
 ## 以后怎么推新版本 / 改下载链接
 
@@ -27,27 +30,17 @@
   "version": "1.5.6",
   "versionCode": 26,
   "notes": "1. 一行一条\n2. …",
-  "downloadUrl": "夸克网盘 / 飞书云盘 / 任何链接",
+  "downloadUrl": "网盘 / 飞书云盘 / 任何链接",
   "apkUrl": "",
-  "pageUrl": "https://gcore.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/index.html"
+  "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
 ```
 
-- `versionCode` 必须大于 App 当前 versionCode，客户端靠它判断「有新版」。
+- `versionCode` 必须大于 App 当前 versionCode，客户端靠它判断有没有新版。
 - `downloadUrl`：App「打开下载链接」「复制链接」和下载页按钮都读它。
-- `apkUrl`：可选，APK 直链（以 .apk 结尾）。填了以后 App 弹窗多一个「下载并安装」直接走系统下载器。
-
-改完提交到 `main` 分支后，jsDelivr 会缓存分支文件，需要刷一下缓存（在电脑上跑一次即可）：
-
-```
-curl "https://purge.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json"
-curl "https://purge.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/index.html"
-```
-
-也可以直接让助手改：助手会用 GitHub 接口更新 `update.json` 再 purge。
+- `apkUrl`：可选，填 APK 直链（.apk）时 App 弹窗主按钮变成「下载并安装」，走系统下载器。
 
 ## 说明
 
-- **下载链接不写死在 APK 里，也不写死在下载页 HTML 里**：APK 只存上面 6 个清单地址；`index.html` 每次打开都 `fetch('update.json')` 现读。所以换链接 = 改 `update.json` 的 `downloadUrl` 一行，App 和下载页同时生效。
-- `raw.githubusercontent.com` 在国内直连经常不通，所以前四个 jsDelivr 镜像是主力，5/6 只是兜底。
-- App 端逻辑在 `D:\FifthPocket\Android\FifthPocketAndroid\app\src\main\java\com\fifthpocket\app\core\UpdateManager.kt`，UI 在 `...\ui\UpdateUi.kt`。
+- 下载链接不写死在 APK 里，也不写死在下载页 HTML 里：换链接 = 改 `update.json` 的 `downloadUrl` 一行，App 弹窗和下载页同时生效，不用重新出包。
+- 当前清单：v1.5.5 (25)，APK 飞书云盘链接 https://my.feishu.cn/file/AGnKbwhH2oqizmxu5tucIgRZnid

@@ -111,12 +111,21 @@
     </section>
 
     <div class="foot">
-      页面里的版本号、更新说明、下载链接都实时读取同目录的 <b>update.json</b><br>改链接只需改清单，不用重装 App、不用改本页
+      页面里的版本号、更新说明、下载链接都实时读取线上的 <b>update.json</b><br>改链接只需改清单，不用重装 App、不用改本页
     </div>
   </div>
 
 <script>
   (function () {
+    var API_URL = 'https://api.github.com/repos/chent4370-hue/fifthpocket-update/contents/update.json';
+    var MANIFEST_URLS = [
+      API_URL,
+      'https://gcore.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json',
+      'https://testingcf.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json',
+      'https://fastly.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json',
+      'https://cdn.jsdelivr.net/gh/chent4370-hue/fifthpocket-update@main/update.json',
+      'update.json'
+    ];
     var FALLBACK = {
       version: '1.5.5',
       notes: document.getElementById('notes').textContent,
@@ -141,11 +150,18 @@
         warn2.classList.remove('hidden');
       }
     }
+    function loadManifest(i) {
+      if (i >= MANIFEST_URLS.length) return;
+      var u = MANIFEST_URLS[i];
+      var opt = { cache: 'no-store' };
+      if (u === API_URL) opt.headers = { 'Accept': 'application/vnd.github.raw' };
+      fetch(u === API_URL ? u : u + (u.indexOf('?') < 0 ? '?t=' : '&t=') + Date.now(), opt)
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (j) { if (j && (j.version || j.versionCode)) apply(j); else throw new Error('bad json'); })
+        .catch(function () { loadManifest(i + 1); });
+    }
     apply(FALLBACK);
-    fetch('update.json?t=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (j) { if (j && (j.version || j.versionCode)) apply(j); })
-      .catch(function () {});
+    loadManifest(0);
 
     document.getElementById('copy').addEventListener('click', function () {
       var url = window.__dlUrl || '';
@@ -167,7 +183,6 @@
       try { document.execCommand('copy'); } catch (e) {}
       document.body.removeChild(ta);
     }
-  })();
-</script>
+  })();</script>
 </body>
 </html>
