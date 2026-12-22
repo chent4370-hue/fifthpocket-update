@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-22",
+  "style": {
+    "searchTitle": "查紫薯够不够",
+    "searchPlaceholder": "搜索皮肤 / 挂件，查当前紫薯够不够",
+    "quickTitle": "快捷选项",
+    "confirmText": "确定查找",
+    "addWishText": "加入心愿单",
+    "emptyText": "没有找到匹配的皮肤",
+    "noDataTitle": "还没有紫薯数据",
+    "noDataText": "当前没有识别到紫薯，是否立即前往自动识别？",
+    "accent": "#007AFF",
+    "notice": ""
+  },
+  "search": {
+    "maxResults": 24,
+    "showOffline": true
+  },
+  "quickOptions": [
+    { "id": "ny_girl", "label": "小女孩·侲僮", "query": "小女孩 侲僮", "type": "skin", "price": 0, "enabled": true, "order": 0 },
+    { "id": "ny_girl_acc", "label": "侲僮金挂", "query": "小女孩 侲僮配套稀世挂件", "type": "skin", "price": 0, "enabled": true, "order": 1 },
+    { "id": "ny_guard", "label": "守夜人·傩卫", "query": "守夜人 傩卫", "type": "skin", "price": 0, "enabled": true, "order": 2 },
+    { "id": "ny_puppet", "label": "木偶师·梦官", "query": "木偶师 梦官", "type": "skin", "price": 0, "enabled": true, "order": 3 },
+    { "id": "price_gold_skin", "label": "金皮 12888", "query": "金皮", "type": "price", "price": 12888, "enabled": true, "order": 4 },
+    { "id": "price_purple_skin", "label": "紫皮 4888", "query": "紫皮", "type": "price", "price": 4888, "enabled": true, "order": 5 },
+    { "id": "price_gold_acc", "label": "金挂 8388", "query": "金挂", "type": "price", "price": 8388, "enabled": true, "order": 6 },
+    { "id": "price_purple_acc", "label": "紫挂 3888", "query": "紫挂", "type": "price", "price": 3888, "enabled": true, "order": 7 },
+    { "id": "price_purple_follower", "label": "紫随从 3188", "query": "紫随从", "type": "price", "price": 3188, "enabled": true, "order": 8 }
+  ],
+  "skinAdditions": [],
+  "skinOverrides": []
+}
