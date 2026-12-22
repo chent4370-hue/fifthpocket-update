@@ -1,8 +1,8 @@
 {
-  "version": "1.5.14",
-  "versionCode": 34,
-  "notes": "1. 新增「识别辅助框」：自动识别到哪里，就在屏幕上实时框住哪里；转到下一个识别区，上一个框立即消失，停下来自动收掉\n2. 顶栏 紫薯 / 线索 / 灵感 / 回声 按从左到右依次亮框（在原识别总耗时内播完，不额外拖慢）\n3. 背包逐格框物品、框卡面数量数字、框右侧详情文字；协会图标 / 主页字段 / 商店碎片、进入游戏的各入口按钮也有对应框\n4. 首页「自动识别」卡片和设置页新增「显示识别辅助框」开关，默认开，可随时关闭；框画在识别区外沿，不遮住识别像素\n5. 同时包含 v1.5.13 的角标数字字形与面板识别修正；本版已完成编译校验，真机识别框效果待手机实测",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IpFobRbNSo3E0dxwIYGcSeEdnwf",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IpFobRbNSo3E0dxwIYGcSeEdnwf",
+  "version": "1.5.31",
+  "versionCode": 51,
+  "notes": "1. 平板协会补齐：3:2 / 16:10 等平板画幅也能自动进协会 → 读主页 → 进商店 → 读协会币和碎片 → 安全返回大厅；协会图标改用多尺度匹配，页面改整屏 OCR，新老算法都支持\n2. 平面背包 / 顶栏 / 手记继续适配：等比归一化左对齐留黑，背包 5 列网格自适应，顶栏紫薯 / 线索 / 灵感 / 回声按内容宽识别\n3. 极速模式（默认关）：开启后快速拖动翻页，到终点先停一下再抬手防惯性；建议手机性能好的选\n4. 设置页可调 UI 大小 / 字体大小，默认更紧凑高密度；方案页可自选数量、快捷气泡、已有加可获分开显示\n5. 识别辅助框：自动识别到哪里就框住哪里；新算法双帧截图后置复核 + 待确认队列，老算法保留\n6. 远程配置管理页支持自调样式；诊断导出与日志清理优化\n7. 更新推送改用免登录直链，启动强制检查更新",
+  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cg0HbfaW3oWUNqxfqcBcaH52nXe",
+  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cg0HbfaW3oWUNqxfqcBcaH52nXe",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
