@@ -1,8 +1,8 @@
 {
-  "version": "1.5.33",
-  "versionCode": 53,
-  "notes": "1. 平板横屏界面升级为电脑版同款：顶栏 + 左侧导航 + 9 页布局（首页/背包/皮肤计算/方案规划/结果/参数表/使用说明/设置/其他），字号、圆角卡片、描边与胶囊按钮按电脑版 1:1 还原\n2. 首页搜索弹窗整屏双栏重排：左侧搜索条件、右侧搜索预览；快捷选项、数量调整和匹配明细独立滚动，底部按钮固定可见，支持状态栏/导航栏/软键盘避让\n3. 搜索预览直接显示当前可用 / 所选合计 / 还差或富余状态，价格项可调数量并勾选加入心愿单；手机版保留原紧凑弹窗\n4. 平板深浅色与 Apple HIG 视觉统一，安卓专属功能集中到侧栏「其他」页",
-  "downloadUrl": "https://github.com/chent4370-hue/fifthpocket-apk/releases/download/v1.5.33/FifthPocket-Android-v1.5.33.apk",
-  "apkUrl": "https://aka.doubaocdn.com/s/mYBHa5zWOc",
+  "version": "1.5.34",
+  "versionCode": 54,
+  "notes": "1. 手机版搜索弹窗同样改为整屏布局，不再使用紧凑弹窗：顶部标题栏 + 中间单列滚动区（搜索条件 / 搜索预览）+ 有结果时底部固定操作栏\n2. 搜索条件与搜索预览改为独立卡片，快捷选项、数量调整和匹配明细都在整屏滚动区中展示，不再被 760dp 高度限制裁切或挤压\n3. 有结果时底部固定「加入心愿单 / 完成」，并保留已加入提示；支持状态栏 / 导航栏 / 软键盘避让\n4. 平板横屏搜索弹窗保持整屏双栏布局不变",
+  "downloadUrl": "https://github.com/chent4370-hue/fifthpocket-apk/releases/download/v1.5.34/FifthPocket-Android-v1.5.34.apk",
+  "apkUrl": "https://aka.doubaocdn.com/s/KwpyG1gGIi",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
