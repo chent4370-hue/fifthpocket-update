@@ -1,8 +1,8 @@
 {
-  "version": "1.5.31",
-  "versionCode": 51,
-  "notes": "1. 平板协会补齐：3:2 / 16:10 等平板画幅也能自动进协会 → 读主页 → 进商店 → 读协会币和碎片 → 安全返回大厅；协会图标改用多尺度匹配，页面改整屏 OCR，新老算法都支持\n2. 平板背包 / 顶栏 / 手记继续适配：等比归一化左对齐留黑，背包 5 列网格自适应，顶栏紫薯 / 线索 / 灵感 / 回声按内容宽识别\n3. 极速模式（默认关）：开启后快速拖动翻页，到终点先停一下再抬手防惯性；建议手机性能好的选\n4. 设置页可调 UI 大小 / 字体大小，默认更紧凑高密度；方案页可自选数量、快捷气泡、已有加可获分开显示\n5. 识别辅助框：自动识别到哪里就框住哪里；新算法双帧截图后置复核 + 待确认队列，老算法保留\n6. 远程配置管理页支持自调样式；诊断导出与日志清理优化\n7. 更新推送改用免登录直链，启动强制检查更新",
-  "downloadUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cg0HbfaW3oWUNqxfqcBcaH52nXe",
-  "apkUrl": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Cg0HbfaW3oWUNqxfqcBcaH52nXe",
+  "version": "1.5.33",
+  "versionCode": 53,
+  "notes": "1. 平板横屏界面升级为电脑版同款：顶栏 + 左侧导航 + 9 页布局（首页/背包/皮肤计算/方案规划/结果/参数表/使用说明/设置/其他），字号、圆角卡片、描边与胶囊按钮按电脑版 1:1 还原\n2. 首页搜索弹窗整屏双栏重排：左侧搜索条件、右侧搜索预览；快捷选项、数量调整和匹配明细独立滚动，底部按钮固定可见，支持状态栏/导航栏/软键盘避让\n3. 搜索预览直接显示当前可用 / 所选合计 / 还差或富余状态，价格项可调数量并勾选加入心愿单；手机版保留原紧凑弹窗\n4. 平板深浅色与 Apple HIG 视觉统一，安卓专属功能集中到侧栏「其他」页",
+  "downloadUrl": "https://github.com/chent4370-hue/fifthpocket-apk/releases/download/v1.5.33/FifthPocket-Android-v1.5.33.apk",
+  "apkUrl": "https://aka.doubaocdn.com/s/mYBHa5zWOc",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
