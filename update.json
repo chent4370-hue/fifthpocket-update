@@ -1,8 +1,8 @@
 {
-  "version": "1.5.34",
-  "versionCode": 54,
-  "notes": "1. 手机版搜索弹窗同样改为整屏布局，不再使用紧凑弹窗：顶部标题栏 + 中间单列滚动区（搜索条件 / 搜索预览）+ 有结果时底部固定操作栏\n2. 搜索条件与搜索预览改为独立卡片，快捷选项、数量调整和匹配明细都在整屏滚动区中展示，不再被 760dp 高度限制裁切或挤压\n3. 有结果时底部固定「加入心愿单 / 完成」，并保留已加入提示；支持状态栏 / 导航栏 / 软键盘避让\n4. 平板横屏搜索弹窗保持整屏双栏布局不变",
-  "downloadUrl": "https://github.com/chent4370-hue/fifthpocket-apk/releases/download/v1.5.34/FifthPocket-Android-v1.5.34.apk",
-  "apkUrl": "https://aka.doubaocdn.com/s/KwpyG1gGIi",
+  "version": "1.5.41",
+  "versionCode": 57,
+  "notes": "1. 正式版新增「线索」模式：首页独立切换按钮，进入后手机底栏 / 平板侧栏整体换成线索专用页（目标 / 计划 / 结果 / 说明），可随时返回紫薯，自动保存填写内容\n2. 目标页：目前拥有线索、常用目标 / 归宿物品 / 全部、数量步进、自定义单价与数量、重置；底部固定显示目标合计与还需攒多少\n3. 计划页：限时 / 无时间限制、起止日期与周数规则、赛季末 +800、每日固定、每周分享与随笔浮想、每周特定日期、一次性奖励、推理之径周上限与骰子、游戏外、自定义渠道；手机单列、平板双栏全屏利用\n4. 结果页：预计能否达成、线索合计、兑换目标、任务明细、回声花费与补充渠道提示；无时间限制自动反推所需天数、日均获取与预计完成日期，支持一键复制明细\n5. 说明页：整理目标单价、计算规则与参考包口径差异；本正式版关闭加速测试快路径（SPEED_BETA=false），版本号 1.5.41（versionCode 57）",
+  "downloadUrl": "https://aka.doubaocdn.com/s/TMqN49tNuD",
+  "apkUrl": "https://aka.doubaocdn.com/s/TMqN49tNuD",
   "pageUrl": "https://4mp46xbf1ampn.doubao.link/app/app_17ma30thrh7"
 }
